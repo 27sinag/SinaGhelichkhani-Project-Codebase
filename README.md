@@ -1,6 +1,6 @@
 # Sina Ghelichkhani Projects Codebase
 
-**This is the codebase for my 3D printed robot arm, my Alice-layout mechanical keyboard and my wind sensing drone.** They were programmed locally in VSCode and Arduino IDE and are now uploaded to GitHub.
+**This is the codebase for three projects: my 3D printed robot arm, my Alice-layout mechanical keyboard and my wind sensing drone.** All three were programmed locally in VSCode and Arduino IDE and are now uploaded to GitHub.
 
 Middle/High school robotics projects. Each folder is one project, with its own README and pictures.
 
@@ -20,4 +20,4 @@ Middle/High school robotics projects. Each folder is one project, with its own R
 
 ## wind sensing drone
 
-<a href="wind-sensing"><img src="wind-sensing/Graphs/Fig1_primary_trial_vs_ERA5.png" width="600" alt="wind speed from the drone compared to ERA5"></a>
+<a href="wind-sensing"><img src="wind-sensing/pictures/drone.webp" width="600" alt="wind sensing quadcopter with its controller"></a>
