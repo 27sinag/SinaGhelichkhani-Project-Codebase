@@ -1,5 +1,7 @@
 # Sina Ghelichkhani Projects Codebase
 
+**This is the codebase for my 3D printed robot arm and my Alice-layout mechanical keyboard.** Both were programmed locally in VSCode and Arduino IDE and are now uploaded to GitHub.
+
 Middle/High school robotics projects. Each folder is one project, with its own README and pictures.
 
 | Project | What it is |
