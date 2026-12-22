@@ -1,22 +1,22 @@
-// Motor 1 Pin Definitions
-const int stepPin1 = 10; 
-const int dirPin1 = 11;  
+// Motor 1 Pin Definitions (yaw, same pins as src/config.h)
+const int stepPin1 = 5; 
+const int dirPin1 = 6;  
 
-// Motor 2 Pin Definitions
-const int stepPin2 = 12; 
-const int dirPin2 = 13;  
+// Motor 2 Pin Definitions (shoulder, same pins as src/config.h)
+const int stepPin2 = 10; 
+const int dirPin2 = 9;  
 
-// Motor 3 Pin Definitions
-const int stepPin3 = 4; 
-const int dirPin3 = 5;  
+// Motor 3 Pin Definitions (elbow, same pins as src/config.h)
+const int stepPin3 = 8; 
+const int dirPin3 = 7;  
 
-// Motor 4 Pin Definitions
-const int stepPin4 = 2; 
-const int dirPin4 = 3;  
+// Motor 4 Pin Definitions (wrist, same pins as src/config.h)
+const int stepPin4 = 26; 
+const int dirPin4 = 27;  
 
-// Motor 5 Pin Definitions
-const int stepPin5 = 6; 
-const int dirPin5 = 7;  
+// Motor 5 Pin Definitions (roll, same pins as src/config.h)
+const int stepPin5 = 28; 
+const int dirPin5 = 29;  
 
 // 1.75x RANGE PRESERVED: Master loop runs for 5600 steps total
 const int totalMasterSteps = 5600; 

@@ -19,4 +19,16 @@
 ## how to use it
 
 - **IK firmware:** open this folder in PlatformIO and upload. Send `H` to home, then `K x y z pitch roll` (mm, degrees) to move.
-- **motor test:** open the `.ino` in the Arduino IDE and upload. It starts moving right away and repeats.
+- **motor test:** open the `.ino` in the Arduino IDE, pick Arduino Mega and upload. It starts moving right away and repeats.
+
+## pins (Arduino Mega)
+
+Both programs use the same pins. To change them, edit `src/config.h` and the top of the `.ino`.
+
+| Motor | Joint | Step pin | Direction pin |
+| --- | --- | --- | --- |
+| 1 | yaw | 5 | 6 |
+| 2 | shoulder | 10 | 9 |
+| 3 | elbow | 8 | 7 |
+| 4 | wrist pitch | 26 | 27 |
+| 5 | wrist roll | 28 | 29 |
